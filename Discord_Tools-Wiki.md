@@ -106,7 +106,7 @@ Returns a List of Channels in `guild`.
 ```
 ["chatroom","media","memes"]
 ```
-***
+
 ***
 `.NavigateChannel(guild,chnl)`
 
