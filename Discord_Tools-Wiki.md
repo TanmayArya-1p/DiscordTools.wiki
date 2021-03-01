@@ -6,19 +6,19 @@ A package to simulate user experience in Discord programatically using Selenium 
 ## **Import** 
 
 ```python
-from discordtools import DT
+from Discord_Tools.main import DT
 ```
 ***
 
 ## **Initializing The Discord Tools Class**
 
 ```python
-from discordtools import DT
+from Discord_Tools.main import DT
 
 user = DT(Usrnm,Pswrd)
 ```
 
-After initialising, an instance of the Selenium Chrome Window will open.
+After initializing, an instance of the Selenium Chrome Window will open.
 ***
 **Often,Discord prompts the user with a captcha(HCaptcha) or will ask the user to confirm new login location.**
 
